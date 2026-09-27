@@ -12,8 +12,3 @@ hover → 콘텐츠 표시까지의 지연을 cold/warm 비교로 측정합니�
 ## 측정 결과
 
 콘텐츠 표시 지연 **105.3ms → 4.6ms** (약 96% 절감).
-
-## 측정 화면
-
-- 앱 쉘/사이드바: `docs/screenshots/01-settings.png`, `05-nav-back.png` ([repo](https://github.com/cyjoon68/push-workspace/tree/develop/docs/screenshots))
-- 측정 테스트: [`sidebar-prefetch.test.tsx`](https://github.com/push-dot/push-fe/blob/develop/src/app/ui/sidebar-prefetch.test.tsx)
