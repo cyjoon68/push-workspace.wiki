@@ -8,6 +8,7 @@
 - [목록 가상화](목록-가상화) — 마운트 노드 1,000개 → 10개 안팎
 - [seq 재연결 복원](seq-재연결-복원) — 스트림 유실·중복 방지
 - [디자인 시스템 패키지](디자인-시스템-패키지) — vanilla-extract 토큰/variants 분리
+- [Optimistic 액션](Optimistic-액션) — onMutate 임시 행과 롤백
 
 ## 저장소
 
